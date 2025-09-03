@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pois>
+    <poi>
+        <pid>xml_001</pid>
+        <pname>Grand Plaza Hotel</pname>
+        <platitude>40.7549</platitude>
+        <plongitude>-73.9840</plongitude>
+        <pcategory>hotel</pcategory>
+        <pratings>[4.3, 4.5, 4.1, 4.4, 4.2]</pratings>
+    </poi>
+    <poi>
+        <pid>xml_002</pid>
+        <pname>Budget Inn</pname>
+        <platitude>40.7282</platitude>
+        <plongitude>-73.9942</plongitude>
+        <pcategory>hotel</pcategory>
+        <pratings>3.2,3.5,3.0,3.8</pratings>
+    </poi>
+</pois>

@@ -1,0 +1,34 @@
+[
+    {
+        "id": "",
+        "name": "Empty ID Test",
+        "coordinates": {
+            "latitude": 40.7128,
+            "longitude": -74.0060
+        },
+        "category": "test",
+        "ratings": []
+    },
+    {
+        "id": "json_edge_001",
+        "name": "Missing Coordinates",
+        "category": "test",
+        "ratings": [
+            4.0
+        ]
+    },
+    {
+        "id": "json_edge_002",
+        "name": "Invalid Coordinates",
+        "coordinates": {
+            "latitude": "invalid",
+            "longitude": "invalid"
+        },
+        "category": "test",
+        "ratings": [
+            4.0,
+            "invalid",
+            3.0
+        ]
+    }
+]

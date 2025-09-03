@@ -1,0 +1,35 @@
+[
+    {
+        "id": "json_001",
+        "name": "The Golden Fork",
+        "coordinates": {
+            "latitude": 40.7505,
+            "longitude": -73.9934
+        },
+        "category": "restaurant",
+        "ratings": [
+            4.5,
+            4.2,
+            4.8,
+            4.0,
+            4.6
+        ],
+        "description": "Fine dining with exceptional service"
+    },
+    {
+        "id": "json_002",
+        "name": "Coffee Central",
+        "coordinates": {
+            "latitude": 40.7614,
+            "longitude": -73.9776
+        },
+        "category": "cafe",
+        "ratings": [
+            3.8,
+            4.0,
+            3.5,
+            4.2
+        ],
+        "description": "Cozy coffee shop in the heart of the city"
+    }
+]

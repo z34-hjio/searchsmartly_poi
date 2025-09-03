@@ -1,0 +1,6 @@
+poi_id,poi_name,poi_latitude,poi_longitude,poi_category,poi_ratings
+edge_001,"Restaurant with ""quotes""",40.7128,-74.0060,restaurant,"[4.5, 4.0]"
+edge_002,Empty Ratings Location,40.7128,-74.0060,hotel,""
+edge_003,Comma Separated Ratings,40.7128,-74.0060,cafe,"4.0,4.5,3.5"
+edge_004,Location with émojis 🍕,40.7128,-74.0060,restaurant,[5.0]
+edge_005,,40.7128,-74.0060,unknown,[3.0]
